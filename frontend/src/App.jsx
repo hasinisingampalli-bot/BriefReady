@@ -19,7 +19,7 @@ function App() {
     setLoading(true)
 
     try {
-      const response = await fetch('http://localhost:5000/api/analyze', {
+      const response = await fetch('https://briefready-backend-b182.onrender.com/api/analyze', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'
