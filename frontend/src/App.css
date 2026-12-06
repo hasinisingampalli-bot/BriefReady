@@ -1,0 +1,301 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app {
+  min-height: 100vh;
+  background: #fffdf8;
+  color: #252525;
+  overflow: hidden;
+}
+
+/* Navigation */
+
+.navbar {
+  width: 100%;
+  padding: 25px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: 900;
+  letter-spacing: -1px;
+  color: #29251f;
+}
+
+.logo span {
+  color: #ed792e;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.login-btn,
+.signup-btn {
+  padding: 12px 23px;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 700;
+  border: none;
+}
+
+.login-btn {
+  background: transparent;
+  color: #252525;
+}
+
+.signup-btn {
+  background: #f0b92f;
+  color: #252525;
+}
+
+/* Hero section */
+
+.hero {
+  width: 100%;
+  min-height: calc(100vh - 85px);
+  padding: 65px 8% 25px;
+  background:
+    radial-gradient(ellipse at 95% 5%, #ffe4a2 0%, transparent 32%),
+    linear-gradient(135deg, #fffdf8 45%, #fff5dc 100%);
+}
+
+.hero-content {
+  text-align: center;
+  animation: slideIn 1s ease both;
+}
+
+.small-label {
+  display: inline-block;
+  padding: 9px 18px;
+  border-radius: 30px;
+  background: #fff0ce;
+  color: #a65b20;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 24px;
+}
+
+.hero-title {
+  font-size: clamp(43px, 6vw, 76px);
+  line-height: 1.08;
+  letter-spacing: -3px;
+  font-weight: 900;
+  color: #252525;
+}
+
+.hero-title span {
+  color: #e97935;
+}
+
+.hero-subtitle {
+  margin-top: 22px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #716b60;
+  animation: fadeUp 1s ease 0.35s both;
+}
+
+/* Request section */
+
+.request-section {
+  width: 100%;
+  max-width: 1120px;
+  margin: 55px auto 0;
+  padding: 32px;
+  background: #ffffff;
+  border: 1px solid #f0e8d8;
+  border-radius: 17px;
+  box-shadow: 0 15px 45px rgba(99, 76, 36, 0.10);
+  animation: fadeUp 1s ease 0.5s both;
+}
+
+.request-heading h2 {
+  font-size: 22px;
+  color: #292929;
+  margin-bottom: 8px;
+}
+
+.request-heading p {
+  font-size: 14px;
+  color: #888174;
+  margin-bottom: 22px;
+}
+
+.request-input {
+  display: block;
+  width: 100%;
+  min-height: 175px;
+  padding: 20px;
+  border: 1px solid #e6dfd2;
+  border-radius: 11px;
+  outline: none;
+  resize: vertical;
+  background: #fffefa;
+  color: #292929;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.request-input::placeholder {
+  color: #aaa397;
+}
+
+.request-input:focus {
+  border-color: #e99a45;
+  box-shadow: 0 0 0 3px rgba(233, 154, 69, 0.12);
+}
+
+/* Buttons */
+
+.request-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 22px;
+}
+
+.analyse-btn {
+  padding: 15px 27px;
+  border: none;
+  border-radius: 8px;
+  background: #ed792e;
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  transition: 0.25s ease;
+}
+
+.analyse-btn span {
+  margin-left: 10px;
+  font-size: 18px;
+}
+
+.analyse-btn:hover:not(:disabled) {
+  background: #d9641e;
+  transform: translateY(-2px);
+}
+
+.analyse-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.clear-btn {
+  padding: 14px 24px;
+  border: 1px solid #e5dfd4;
+  border-radius: 8px;
+  background: white;
+  color: #615a50;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.clear-btn:hover {
+  background: #fff4e7;
+}
+
+/* Footer */
+
+.hero-footer {
+  max-width: 1120px;
+  margin: 35px auto 0;
+  display: flex;
+  justify-content: space-between;
+  color: #a49a88;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+/* Animations */
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-45px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile responsive */
+
+@media (max-width: 650px) {
+  .navbar {
+    padding: 20px 5%;
+  }
+
+  .logo {
+    font-size: 21px;
+  }
+
+  .nav-links {
+    gap: 5px;
+  }
+
+  .login-btn,
+  .signup-btn {
+    padding: 10px 13px;
+    font-size: 12px;
+  }
+
+  .hero {
+    padding: 55px 5% 25px;
+  }
+
+  .hero-title {
+    letter-spacing: -1.5px;
+  }
+
+  .hero-subtitle {
+    font-size: 15px;
+  }
+
+  .request-section {
+    margin-top: 40px;
+    padding: 20px;
+  }
+
+  .request-heading h2 {
+    font-size: 19px;
+  }
+
+  .request-input {
+    min-height: 180px;
+  }
+
+  .request-actions {
+    flex-wrap: wrap;
+  }
+
+  .hero-footer {
+    gap: 15px;
+    font-size: 8px;
+  }
+}
