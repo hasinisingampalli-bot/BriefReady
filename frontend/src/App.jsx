@@ -3,6 +3,7 @@ import { useState, useEffect } from 'react'
 import './App.css'
 import Analysis from './Analysis'
 import ClientPage from './ClientPage'
+
 const API = import.meta.env.PROD
   ? 'https://briefready-backend-b182.onrender.com'
   : 'http://localhost:5000';
@@ -275,7 +276,7 @@ function App() {
             {projects.map((project) => (
               <div className="history-card" key={project._id}>
 
-                <div>
+                <div className="history-card-content">
                   <h3>
                     {project.request.length > 65
                       ? project.request.substring(0, 65) + '...'
@@ -283,13 +284,12 @@ function App() {
                   </h3>
 
                   <p>
-                    Last updated:{' '}
-                    {new Date(project.updatedAt).toLocaleString()}
+                    Last updated: {new Date(project.updatedAt).toLocaleString()}
                   </p>
                 </div>
 
                 <button
-                  className="analyse-btn"
+                  className="analyse-btn history-open-btn"
                   onClick={() => openProject(project._id)}
                 >
                   Open Project →

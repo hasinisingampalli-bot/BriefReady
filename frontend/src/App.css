@@ -174,6 +174,7 @@
   font-size: 15px;
   font-weight: 700;
   transition: 0.25s ease;
+  cursor: pointer;
 }
 
 .analyse-btn span {
@@ -199,10 +200,88 @@
   color: #615a50;
   font-weight: 600;
   transition: 0.2s ease;
+  cursor: pointer;
 }
 
 .clear-btn:hover {
   background: #fff4e7;
+}
+
+/* Project History */
+
+.project-history {
+  width: 100%;
+  max-width: 1120px;
+  margin: 65px auto 0;
+  padding: 32px;
+  background: #ffffff;
+  border: 1px solid #f0e8d8;
+  border-radius: 17px;
+  box-shadow: 0 12px 35px rgba(99, 76, 36, 0.07);
+}
+
+.project-history .request-heading {
+  margin-bottom: 30px;
+}
+
+.project-history .request-heading p {
+  margin-bottom: 0;
+}
+
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.history-card {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 22px;
+  padding: 28px 30px;
+  background: #fffdf8;
+  border: 1px solid #eee5d6;
+  border-radius: 13px;
+  transition: 0.25s ease;
+}
+
+.history-card:hover {
+  border-color: #edb17e;
+  box-shadow: 0 6px 20px rgba(99, 76, 36, 0.08);
+  transform: translateY(-2px);
+}
+
+.history-card-content {
+  width: 100%;
+}
+
+.history-card-content h3 {
+  font-size: 17px;
+  line-height: 1.7;
+  font-weight: 700;
+  color: #292929;
+  margin-bottom: 13px;
+  overflow-wrap: anywhere;
+}
+
+.history-card-content p {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #888174;
+  margin: 0;
+}
+
+.history-open-btn {
+  align-self: flex-start;
+  min-width: 155px;
+  padding: 13px 22px;
+}
+
+.project-history > .clear-btn {
+  margin-top: 2px;
 }
 
 /* Footer */
@@ -245,6 +324,19 @@
 }
 
 /* Mobile responsive */
+
+@media (min-width: 700px) {
+  .history-card {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+  }
+
+  .history-open-btn {
+    flex-shrink: 0;
+  }
+}
 
 @media (max-width: 650px) {
   .navbar {
@@ -292,6 +384,24 @@
 
   .request-actions {
     flex-wrap: wrap;
+  }
+
+  .project-history {
+    margin-top: 40px;
+    padding: 20px;
+  }
+
+  .history-card {
+    padding: 22px;
+    gap: 18px;
+  }
+
+  .history-card-content h3 {
+    font-size: 15px;
+  }
+
+  .history-open-btn {
+    width: 100%;
   }
 
   .hero-footer {
